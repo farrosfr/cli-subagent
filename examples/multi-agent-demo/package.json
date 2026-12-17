@@ -1,0 +1,10 @@
+{
+  "name": "md-lint-demo",
+  "version": "1.0.0",
+  "description": "Simple Markdown blog linter built by AGY orchestrating OpenCode CLI and Codex CLI",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node cli.js"
+  }
+}
